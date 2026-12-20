@@ -1,0 +1,5 @@
+Nike Retail BV         | TEXT  | 首次投放 2021-10-25 | 投放 1843 天 | 44 个国家
+Nike Retail BV         | IMAGE | 首次投放 2021-10-25 | 投放 1829 天 | 1 个国家
+Nike Retail BV         | IMAGE | 首次投放 2021-10-25 | 投放 1829 天 | 1 个国家
+Nike Retail BV         | IMAGE | 首次投放 2021-10-25 | 投放 1829 天 | 1 个国家
+Nike, Inc.             | TEXT  | 首次投放 2022-11-30 | 投放 1421 天 | 1 个国家
