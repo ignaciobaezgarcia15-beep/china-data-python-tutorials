@@ -55,7 +55,7 @@ for q in qs:
 
 ## 价格
 
-每 1000 条 1 美元，一次完整运行（30 条）约 0.03 美元。 不写代码也可以直接在网页上运行并导出 Excel/CSV：[https://apify.com/neronbaez/zhihu-hot-list-scraper](https://apify.com/neronbaez/zhihu-hot-list-scraper)
+每 1000 条 1.80 美元，一次完整运行（30 条）约 0.05 美元。 不写代码也可以直接在网页上运行并导出 Excel/CSV：[https://apify.com/neronbaez/zhihu-hot-list-scraper](https://apify.com/neronbaez/zhihu-hot-list-scraper)
 
 如果你需要新的字段或功能，欢迎在 Actor 页面的 Issues 里留言。
 

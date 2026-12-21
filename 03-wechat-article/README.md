@@ -53,7 +53,7 @@ Apache Pulsar PMC成员翟佳：Pulsar 2021 展望与规划
 
 ## 价格
 
-每篇全文 0.003 美元（1000 篇 3 美元）。目前按链接提取最稳定。 不写代码也可以直接在网页上运行并导出 Excel/CSV：[https://apify.com/neronbaez/wechat-article-scraper](https://apify.com/neronbaez/wechat-article-scraper)
+每篇全文 0.00549 美元（1000 篇 5.49 美元）。目前按链接提取最稳定。 不写代码也可以直接在网页上运行并导出 Excel/CSV：[https://apify.com/neronbaez/wechat-article-scraper](https://apify.com/neronbaez/wechat-article-scraper)
 
 如果你需要新的字段或功能，欢迎在 Actor 页面的 Issues 里留言。
 

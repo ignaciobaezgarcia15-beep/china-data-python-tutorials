@@ -50,7 +50,7 @@ for p in sorted(posts, key=lambda p: p.get("likes") or 0, reverse=True)[:5]:
 
 ## 价格
 
-每 1000 条微博 2 美元，搜索 30 条约 0.06 美元。注意：不登录时，微博每次搜索大约返回 30 条。 不写代码也可以直接在网页上运行并导出 Excel/CSV：[https://apify.com/neronbaez/weibo-search-scraper](https://apify.com/neronbaez/weibo-search-scraper)
+每 1000 条微博 3.99 美元（2027 年 1 月 4 日起，此前为 2 美元），搜索 30 条约 0.12 美元。注意：不登录时，微博每次搜索大约返回 30 条。 不写代码也可以直接在网页上运行并导出 Excel/CSV：[https://apify.com/neronbaez/weibo-search-scraper](https://apify.com/neronbaez/weibo-search-scraper)
 
 如果你需要新的字段或功能，欢迎在 Actor 页面的 Issues 里留言。
 

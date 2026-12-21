@@ -49,7 +49,7 @@ Nike, Inc.             | TEXT  | 首次投放 2022-11-30 | 投放 1421 天 | 1 �
 
 ## 价格
 
-每条广告 0.001–0.003 美元，10 条带详情的广告约 0.03 美元。 不写代码也可以直接在网页上运行并导出 Excel/CSV：[https://apify.com/neronbaez/google-ads-transparency-scraper](https://apify.com/neronbaez/google-ads-transparency-scraper)
+每条广告 0.0015–0.0025 美元，10 条带详情的广告约 0.025 美元。 不写代码也可以直接在网页上运行并导出 Excel/CSV：[https://apify.com/neronbaez/google-ads-transparency-scraper](https://apify.com/neronbaez/google-ads-transparency-scraper)
 
 如果你需要新的字段或功能，欢迎在 Actor 页面的 Issues 里留言。
 
