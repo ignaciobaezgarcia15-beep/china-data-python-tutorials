@@ -10,9 +10,14 @@
 |---|---|
 | [用 Python 实时获取抖音热榜（抖音热搜）数据](01-douyin-hot-search/) | [neronbaez/douyin-hot-search-scraper](https://apify.com/neronbaez/douyin-hot-search-scraper) |
 | [用 Python 按关键词搜索微博，做品牌舆情监测](02-weibo-search/) | [neronbaez/weibo-search-scraper](https://apify.com/neronbaez/weibo-search-scraper) |
-| [用 Python 批量提取微信公众号文章全文（标题、作者、发布时间、正文）](03-wechat-article/) | [neronbaez/wechat-article-scraper](https://apify.com/neronbaez/wechat-article-scraper) |
 | [用 Python 查看竞争对手在谷歌投放的所有广告（谷歌广告透明度中心）](04-google-ads-transparency/) | [neronbaez/google-ads-transparency-scraper](https://apify.com/neronbaez/google-ads-transparency-scraper) |
 | [用 Python 获取知乎热榜，找到“热度高、回答少”的问题](05-zhihu-hot-list/) | [neronbaez/zhihu-hot-list-scraper](https://apify.com/neronbaez/zhihu-hot-list-scraper) |
+
+## 已停用的教程
+
+| 教程 | 状态 |
+|---|---|
+| [微信公众号文章](03-wechat-article/) | 所用 Actor 已停用，代码无法运行 |
 
 ## 快速开始
 

@@ -1,5 +1,7 @@
 # 用 Python 批量提取微信公众号文章全文（标题、作者、发布时间、正文）
 
+> **注意：** 本教程使用的 Actor 已停用，下面的代码无法再运行，仅供参考。
+
 做研究或者整理语料时，常常需要把公众号文章转成结构化数据。本文用 Python 把 mp.weixin.qq.com 文章链接批量转成 JSON：标题、公众号、作者、准确发布时间、正文和字数。
 
 说明：本文用的 Actor 是我自己开发的，只读取公开数据，不需要登录，也不需要中国手机号。
@@ -50,11 +52,5 @@ Apache Pulsar PMC成员翟佳：Pulsar 2021 展望与规划
 ## 进阶用法
 
 把正文存进数据库或向量库，就可以做全文检索或者给大模型做知识库。
-
-## 价格
-
-每篇全文 0.00549 美元（1000 篇 5.49 美元）。目前按链接提取最稳定。 不写代码也可以直接在网页上运行并导出 Excel/CSV：[https://apify.com/neronbaez/wechat-article-scraper](https://apify.com/neronbaez/wechat-article-scraper)
-
-如果你需要新的字段或功能，欢迎在 Actor 页面的 Issues 里留言。
 
 运行：`python main.py`（示例输出见 `output_example.txt`）
