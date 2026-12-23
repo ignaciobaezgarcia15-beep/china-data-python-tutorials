@@ -1,5 +1,7 @@
 # 用 Python 按关键词搜索微博，做品牌舆情监测
 
+> **注意：** 本教程使用的 Actor 将于 **2027 年 1 月 31 日**停用。在此之前代码可以正常运行，请提前导出数据。
+
 想知道大家在微博上怎么说你的品牌？本文用 Python 按关键词搜索微博（综合、实时、热门），拿到每条微博的点赞、转发、评论和作者，并按互动量排序。示例品牌：蜜雪冰城。
 
 说明：本文用的 Actor 是我自己开发的，只读取公开数据，不需要登录，也不需要中国手机号。
@@ -50,8 +52,6 @@ for p in sorted(posts, key=lambda p: p.get("likes") or 0, reverse=True)[:5]:
 
 ## 价格
 
-每 1000 条微博 3.99 美元（2027 年 1 月 4 日起，此前为 2 美元），搜索 30 条约 0.12 美元。注意：不登录时，微博每次搜索大约返回 30 条。 不写代码也可以直接在网页上运行并导出 Excel/CSV：[https://apify.com/neronbaez/weibo-search-scraper](https://apify.com/neronbaez/weibo-search-scraper)
-
-如果你需要新的字段或功能，欢迎在 Actor 页面的 Issues 里留言。
+每 1000 条 2 美元（2026 年 12 月的价格），搜索 30 条约 0.06 美元。注意：不登录时，微博每次搜索大约返回 30 条。
 
 运行：`python main.py`（示例输出见 `output_example.txt`）
